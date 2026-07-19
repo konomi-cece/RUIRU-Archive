@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Gowun Batang", "Noto Serif SC", serif;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-beige-50: #FCFAF6;
+  --color-beige-100: #FAF6F0;
+  --color-beige-200: #F4ECE1;
+  --color-beige-300: #E6D8C8;
+  --color-beige-400: #D0BC9F;
+  --color-beige-700: #6B5C4C;
+  --color-beige-800: #4A3D30;
+  --color-beige-900: #2E251C;
+  
+  --color-naver-green: #03C75A;
+  --color-naver-light: #E6F9EE;
+}
+
+body {
+  background-color: var(--color-beige-100);
+  color: var(--color-beige-900);
+  font-family: var(--font-sans);
+}
+
+.font-serif-korean {
+  font-family: var(--font-serif);
+}
+
+/* Scrollbar styling for that minimalist retro feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-beige-50);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-beige-300);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-beige-400);
+}
+
+/* Custom ruled paper lines for handwriting diary posts */
+.bg-notebook-lines {
+  background-image: linear-gradient(rgba(230, 216, 200, 0.4) 1px, transparent 1px);
+  background-size: 100% 1.7rem;
+  line-height: 1.7rem;
+}
+
+/* Marquee Scrolling Animation for BGM Player */
+@keyframes marquee {
+  0% { transform: translateX(20%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 16s linear infinite;
+  animation-play-state: running;
+}
+
+/* Page transitions & loading micro-animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slideUp {
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Spinning disc custom timing */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin {
+  animation: spin 8s linear infinite;
+}
+
+

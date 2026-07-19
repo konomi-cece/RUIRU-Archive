@@ -1,0 +1,6 @@
+{
+  "name": "Ruiru's Archive",
+  "description": "A personal blog website inspired by Naver Blog and Korean personal homepage culture, showcasing cultural observations, diaries, and brand projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
